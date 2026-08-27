@@ -31,6 +31,9 @@ while True:
             print("CEP invalido! Digite 8 numeros, sem espacos ou tracos")
             continue
         dados = consultar_cep(cep)
+        if dados.get("erro"):
+            print("CEP não encontrado.")
+            continue
         exibir_endereco(dados)
     elif opcao == "2":
         print("Até logo!")
