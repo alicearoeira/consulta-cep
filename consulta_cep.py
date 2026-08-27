@@ -1,5 +1,7 @@
 import requests
 
+historico = []
+
 def limparcep(cep):
     return cep.replace("-", "").replace(".", "").strip()
 
@@ -22,10 +24,13 @@ def exibir_endereco(dados):
 while True:
     print("\n=== Consulta de CEP ===")
     print("1 - Buscar um CEP")
-    print("2 - Sair")
+    print("2 - Ver historico de buscas")
+    print("3 - Sair")
     opcao = input("Escolha uma opção: ")
 
     if opcao == "1":
+        exibir_endereco(dados)
+        historico.append(dados)
         cep = limparcep(input("Digite o CEP (so numeros): "))
         if not cep_valido(cep):
             print("CEP invalido! Digite 8 numeros, sem espacos ou tracos")
@@ -36,6 +41,13 @@ while True:
             continue
         exibir_endereco(dados)
     elif opcao == "2":
+        if not historico:
+            print("Neenhuma busca feita ainda")
+        for item in historico:
+            print("Nenhuma busca feita ainda")
+        for item in historico:
+            print(item["cep"], "-", item["logradouro"])    
+    elif opcao == "3":
         print("Até logo!")
         break
     else:
