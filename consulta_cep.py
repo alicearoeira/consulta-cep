@@ -1,5 +1,11 @@
 import requests
 
+def limparcep(cep):
+    return cep.replace("-", "").replace(".", "").strip()
+
+def cep_valido(cep):
+    return cep.isdigit() and len(cep) == 8
+
 def consultar_cep(cep):
     url = f"https://viacep.com.br/ws/{cep}/json/"
     resposta = requests.get(url)
@@ -20,7 +26,10 @@ while True:
     opcao = input("Escolha uma opção: ")
 
     if opcao == "1":
-        cep = input("Digite o CEP (só números): ")
+        cep = limparcep(input("Digite o CEP (so numeros): "))
+        if not cep_valido(cep):
+            print("CEP invalido! Digite 8 numeros, sem espacos ou tracos")
+            continue
         dados = consultar_cep(cep)
         exibir_endereco(dados)
     elif opcao == "2":
