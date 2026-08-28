@@ -1,0 +1,32 @@
+[
+  {
+    "cep": "34010-543",
+    "logradouro": "Rua das Buganvílias",
+    "complemento": "",
+    "unidade": "",
+    "bairro": "Unidade de Vizinhanças Quintas Morro do Chapéu",
+    "localidade": "Nova Lima",
+    "uf": "MG",
+    "estado": "Minas Gerais",
+    "regiao": "Sudeste",
+    "ibge": "3144805",
+    "gia": "",
+    "ddd": "31",
+    "siafi": "4895"
+  },
+  {
+    "cep": "30310-420",
+    "logradouro": "Rua Penafiel",
+    "complemento": "",
+    "unidade": "",
+    "bairro": "Anchieta",
+    "localidade": "Belo Horizonte",
+    "uf": "MG",
+    "estado": "Minas Gerais",
+    "regiao": "Sudeste",
+    "ibge": "3106200",
+    "gia": "",
+    "ddd": "31",
+    "siafi": "4123"
+  }
+]
